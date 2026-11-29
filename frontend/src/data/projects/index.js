@@ -10,10 +10,11 @@ import { dzayer3abrzaman } from "./dzayer3abrzaman";
 import { unihubdz } from "./unihubdz";
 import { leora } from "./leora";
 import { boutiqueKenza } from "./boutiqueKenza";
+import { loutfit } from "./loutfit";
 
-export {  boutiqueKenza, leora, sqlMiroir, mehneti, fitora, dzayer3abrzaman, unihubdz };
+export {  loutfit, boutiqueKenza, leora, sqlMiroir, mehneti, fitora, dzayer3abrzaman, unihubdz };
 
-export const allProjects = [sqlMiroir, mehneti, fitora, dzayer3abrzaman, unihubdz, leora, boutiqueKenza];
+export const allProjects = [loutfit, boutiqueKenza, dzayer3abrzaman, unihubdz, fitora, leora, mehneti, sqlMiroir ];
 
 const LANGS = ["fr", "en", "ar"];
 
